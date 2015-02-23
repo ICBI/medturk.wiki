@@ -16,3 +16,9 @@ Use the following credentials to login:
 **E-mail:**   admin
 
 **Password:** password
+
+Upon login, you should see the following:
+
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/admin.png)
+
+Congrats! You now have medTurk running are logged in. Let's walk through a use-case to demonstrate how medTurk operates.
