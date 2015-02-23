@@ -1,5 +1,5 @@
 # Installation
-To get started, follow the instructions at the [Installation Page](https://github.com/ICBI/medturk/wiki/Installation) page to install medTurk.
+Follow the instructions at [Installation Page](https://github.com/ICBI/medturk/wiki/Installation) page to install.
 
 # Running medTurk
 
