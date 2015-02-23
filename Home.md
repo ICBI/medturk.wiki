@@ -1,1 +1,1 @@
-medTurk is a web server that you host locally to coordinate the activity of multiple curators answering questions based on clinical notes. Please visit our installation page to install
+medTurk is a web server that you host locally to coordinate the activity of multiple curators answering questions based on clinical notes. Please visit our [Installation Page](https://github.com/ICBI/medturk/wiki/Installation) page to install medTurk.
