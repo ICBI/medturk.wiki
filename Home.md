@@ -2,11 +2,9 @@
 
 medTurk is a web server that you host locally to coordinate the activity of multiple curators answering questions based on clinical notes. To get started, follow the instructions at the [Installation Page](https://github.com/ICBI/medturk/wiki/Installation) page to install medTurk.
 
-After installation, you need to run medTurk.
-
 # Running medTurk
 
-Open terminal and run:
+Now that you have medTurk installed, open a terminal and run:
 ```sh
 sudo node server.js
 ```
