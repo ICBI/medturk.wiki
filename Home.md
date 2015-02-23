@@ -21,4 +21,7 @@ Upon login, you should see the following:
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/admin.png)
 
-Congrats! You now have medTurk running are logged in. Let's learn how to use medTurk through a specific use-case. Visit [Use-case: Pediatric Cancer Late Effects](https://github.com/ICBI/medturk/wiki/Pediatric-Cancer-Use-Case-Walkthrough).
+Congrats! You are now setup. 
+
+# Installation
+Let's learn how to use medTurk through a specific use-case. Visit [Use-case: Pediatric Cancer Late Effects](https://github.com/ICBI/medturk/wiki/Pediatric-Cancer-Use-Case-Walkthrough).
