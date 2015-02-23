@@ -23,5 +23,5 @@ Upon login, you should see the following:
 
 Congrats! You are now setup. 
 
-# Installation
+# Using medTurk
 Let's learn how to use medTurk through a specific use-case. Visit [Use-case: Pediatric Cancer Late Effects](https://github.com/ICBI/medturk/wiki/Pediatric-Cancer-Use-Case-Walkthrough).
