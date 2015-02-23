@@ -1,5 +1,4 @@
-# Use-case: Pediatric Cancer Late Effects
-In this fictional scenario, we wish to investigate what cancers and late effects 100 children were diagnosed with. We have access to all of their clinical notes. To begin, we need to add curators to answer the questions we will be asking.
+In this tutorial, we wish to investigate what cancers and late effects 100 children were diagnosed with. We have access to all of their clinical notes. To begin, we need to add curators to answer the questions we will be asking.
 
 In this use-case, we wish to extract information on what cancers and late effects children were diagnosed with. To begin, we need curators to answer these questions. In the Admin Page, you may add Curators by clicking **Add Curator**. 
 
