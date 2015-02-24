@@ -1,7 +1,13 @@
-In this tutorial we use simulated data to investigate cancer and late effects diagnoses for 100 children.
+In this tutorial, you use simulated data to investigate cancer and late effects diagnoses for 100 children. Suppose you are interested in the following questions:
+
+**Was this child diagnosed with Leukemia?**
+
+**Was this child diagnosed with the late effect of X?**
+
+Let's use medTurk to answer these questions.
 
 ## Step 1: Upload Clinical Notes
-We must upload the clinical note sets for these 100 children. This simulated dataset is made available with medTurk. Under the admin page, click 'Create New Dataset'. You may enter an optional description and a required name. Select 'Pediatric Cancer Dataset' from the dataset menu. See screenshot below:
+First, you need to upload the clinical note set for these 100 children (this simulated dataset is made available with medTurk). Under the admin page, click 'Create New Dataset'. You may enter an optional description and a required name. Select 'Pediatric Cancer Dataset' from the dataset menu. See screenshot below:
 
 [TODO: Insert screenshot]
 
@@ -24,4 +30,3 @@ Now that the application is underway, have the curators login. They will be pres
 
 ## Downloading the Data
 At any point, you may download the data by... 
-
