@@ -1,14 +1,27 @@
-In this tutorial, we wish to investigate what cancers and late effects 100 children were diagnosed with. We have access to all of their clinical notes. To begin, we need to add curators to answer the questions we will be asking.
+In this tutorial, using simulated data, we investigate cancer and late effects diagnoses for 100 children.
 
-In this use-case, we wish to extract information on what cancers and late effects children were diagnosed with. To begin, we need curators to answer these questions. In the Admin Page, you may add Curators by clicking **Add Curator**. 
+## Step 1: Upload Clinical Notes
+We must upload the clinical note sets for these 100 children. This simulated dataset is made available with medTurk. Under the admin page, click 'Create New Dataset'. You may enter an optional description and a required name. Select 'Pediatric Cancer Dataset' from the dataset menu. See screenshot below:
 
-[TODO: Image - Show section of Add Curator ]
+[TODO: Insert screenshot]
 
-You will be prompted with the following:
+This makes the dataset available for data application.
 
-[TODO: Image - Show section of Add Curator ]
+## Step 2: Creating a Questionnaire
+With the clinical note set uploaded, we now need to specify what questions should operate on these data. To do this, click **Create New Questionnaire**. You will see a menu as shown below:
 
-Set their e-mail and password. Be sure to instruct your curators to change their password upon login. This step does not need to be repeated for other applications. Once a curator exists in the system, you do not have to repeat this step again.
+[TODO: Insert screenshot]
 
-## Upload Clinical Notes
-You now need to upload a clinical note set that contains all clinical notes for these pediatric cancer patients.
+
+## Step 3: Creating a Data Applications
+Now we want to *apply* our questionnaire on our dataset to create a Data Application. To do this...
+
+You need to also assign curators to this particular application.
+
+## Step 4: Gathering Data
+Now that the application is underway, have the curators login. They will be presented with questions to answer.
+
+
+## Downloading the Data
+At any point, you may download the data by... 
+
