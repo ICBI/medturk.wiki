@@ -1,4 +1,4 @@
-In this tutorial, you use simulated data to investigate cancer and late effects diagnoses for 100 children. Suppose you are interested in the following questions:
+In this tutorial, we use simulated data to investigate cancer and late effects diagnoses for 100 children. Suppose you are interested in the following questions:
 
 **Was this child diagnosed with Leukemia?**
 
