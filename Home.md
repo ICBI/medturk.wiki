@@ -3,7 +3,7 @@ To install, follow the instructions at the [Installation Page](https://github.co
 
 # Running medTurk
 
-Now that you have medTurk installed, open a terminal and run:
+Now that you have medTurk installed, open a terminal and navigate to the directory of the source code. Run the file server.js with the following command:
 ```sh
 sudo node server.js
 ```
@@ -11,17 +11,11 @@ Navigate to **https://localhost** in your web browser. You should see the follow
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/home.png)
 
-Use the following credentials to login:
-
-**E-mail:**   admin
-
-**Password:** password
-
-Upon login, you should see the following:
+medTurk has a default user account with E-mail of **admin** and password of **password**. Use these credentials to login. After a successful login, you will be directed to the admin page:
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/admin.png)
 
-Congrats! You are now setup. 
+Congratulations! medTurk is now ready for use. 
 
 # Using medTurk
-Let's learn how to use medTurk through a tutorials. It uses a clinical note set and a questionnaire pre-installed with medTurk. Follow this tutorial at [Tutorial 1: Pediatric Cancer Late Effects](https://github.com/ICBI/medturk/wiki/Tutorial-1:-Pediatric-Cancer-Late-Effects).
+The best way to learn how to use medTurk, is through a tutorial. Follow this tutorial at [Tutorial: Pediatric Cancer Late Effects](https://github.com/ICBI/medturk/wiki/Tutorial-1:-Pediatric-Cancer-Late-Effects).
