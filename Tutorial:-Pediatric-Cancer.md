@@ -1,8 +1,13 @@
-In this tutorial, we use simulated data to investigate cancer diagnoses for 100 children. Suppose you are interested in what children were diagnosed with leukemia or neuroblastoma.
+In this tutorial, we use simulated data to investigate cancer diagnoses for 100 children. Suppose you're interested if children were diagnosed with leukemia or neuroblastoma.
+
+## Step 1: Add Curator
+Here, we assume no curators have been added. To add one, click **Add Curator** under the Admin Page. You'll see the following:
 
 
-## Step 1: Upload Clinical Notes
-First, we need to upload the clinical note set for these 100 children (this simulated dataset is made available with medTurk). In the Admin page, click 'Create New Dataset'. You may enter an optional description and a required name. Select 'Pediatric Cancer Dataset' from the dataset menu. See screenshot below:
+
+
+## Step 1: Upload Clinical Note Set
+We need to upload the clinical note set for these 100 children (this simulated dataset is made available with medTurk). In the Admin page, click 'Create New Dataset'. Enter a name You may enter an optional description and a required name. Select 'Pediatric Cancer Dataset' from the dataset menu. See screenshot below:
 
 [TODO: Insert screenshot]
 
