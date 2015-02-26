@@ -1,15 +1,27 @@
 In this tutorial, we use simulated data to investigate cancer diagnoses for 100 children. Suppose you're interested if children were diagnosed with leukemia or neuroblastoma.
 
-## Step 1: Add Curator
+## Step 1: Adding Curators
 Here, we assume no curators have been added. To add one, click **Add Curator** under the Admin Page. You'll see the following:
 
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/add_curator.png)
+
+Let's add a curator with:
+<br/>
+<br/>
+**Email:** *curator@example.edu*
+<br/>
+**Password:** *password*
+<br/>
+
+By default, a curator will not have admin privileges. Let's close this dialog box.
 
 
+## Step 2: Upload Clinical Note Set
+We need to upload the clinical note set for these 100 children (this simulated dataset is made available with medTurk). In the Admin page, click **Add Clinical Note Set**. Enter a name You may enter an optional description and a required name. Select *pediatric_cancer* from the Source dropdown. See screenshot below:
 
-## Step 1: Upload Clinical Note Set
-We need to upload the clinical note set for these 100 children (this simulated dataset is made available with medTurk). In the Admin page, click 'Create New Dataset'. Enter a name You may enter an optional description and a required name. Select 'Pediatric Cancer Dataset' from the dataset menu. See screenshot below:
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/create_curator.png)
 
-[TODO: Insert screenshot]
+medTurk looks for folders in the *datasets* directory. To add your own clinical note sets, create a new folder under *datasets* and add your clinical note files there (see: Uploading a Clinical Note Set for more details).
 
 This makes the dataset available for data application.
 
