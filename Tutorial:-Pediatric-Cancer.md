@@ -42,6 +42,14 @@ Our next step is to construct a questionnaire containing the questions we wish t
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/questionnaire.png)
 
 
+To add a new question:
+
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/questionnaire_editor.png)
+
+The completed questionnaire will look like the following:
+
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/final_questionnaire.png)
+
 [TODO: Show how to create questions]
 
 ## Step 4: Creating a Data Application
@@ -60,5 +68,13 @@ You may not see the same question. That's because medTurk randomly distributes q
 
 There's also another way to answer questions, and that's through the Bulk Answer page.
 
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/bulk_answer.png)
+
 ## Downloading the Data
-At any point, you may download the data by... 
+At any point, you may download the data by...
+
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/download_click.png) 
+
+You'll receive a .csv file in your Downloads folder. Upon opening the file, you'll see something like the following:
+
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/data.png)
