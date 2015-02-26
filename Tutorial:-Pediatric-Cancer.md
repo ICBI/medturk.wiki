@@ -34,20 +34,31 @@ To add your own clinical note set, see: Uploading a Clinical Note Set. After thi
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/data_upload.png)
 
-## Step 2: Creating a Questionnaire
-With the clinical note set uploaded, we now need to specify what questions should operate on these data. To do this, click **Create New Questionnaire**. You will see a menu as shown below:
+It reports the date/time this dataset was uploaded, how many patients it contains, and the ability to edit (e.g., change description) or delete. The status of *Active* means it's ready for use.
 
-[TODO: Insert screenshot]
+## Step 3: Creating a Questionnaire
+Our next step is to construct a questionnaire containing the questions we wish to ask on this clinical note set. To do this, click **Create New Questionnaire**. You will see the following page:
+
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/questionnaire.png)
 
 
-## Step 3: Creating a Data Applications
-Now we want to *apply* our questionnaire on our dataset to create a Data Application. To do this...
+[TODO: Show how to create questions]
+
+## Step 4: Creating a Data Application
+Finally, we want to apply our questionnaire to our clinical note set. We refer to this as an *application* or app for short. To create an app, click **Create New Application**.
+
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/application.png)
 
 You need to also assign curators to this particular application.
 
-## Step 4: Gathering Data
-Now that the application is underway, have the curators login. They will be presented with questions to answer.
+## Step 5: Gathering Data
+Now that the application is underway, let's take the role of a curator. Logout and login back in using the credentials of **curator@example.edu**. Once we login, we will see something like the following:
 
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/answer.png)
+
+You may not see the same question. That's because medTurk randomly distributes questions. This helps prevent curators from being assigned the same question.
+
+There's also another way to answer questions, and that's through the Bulk Answer page.
 
 ## Downloading the Data
 At any point, you may download the data by... 
