@@ -30,7 +30,7 @@ Select *pediatric_cancer* from the Source dropdown. See screenshot below:
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/create_curator.png)
 
-To add your own clinical note set, see: Uploading a Clinical Note Set. After this set is uploaded, you'll see the following:
+To add your own clinical note set, see: [Uploading a Clinical Note Set](https://github.com/ICBI/medturk/wiki/Uploading-a--Clinical-Note-Set). After this set is uploaded, you'll see the following:
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/data_upload.png)
 
