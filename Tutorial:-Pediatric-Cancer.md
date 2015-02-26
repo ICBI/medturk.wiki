@@ -17,13 +17,22 @@ By default, a curator will not have admin privileges. Let's close this dialog bo
 
 
 ## Step 2: Upload Clinical Note Set
-We need to upload the clinical note set for these 100 children (this simulated dataset is made available with medTurk). In the Admin page, click **Add Clinical Note Set**. Enter a name You may enter an optional description and a required name. Select *pediatric_cancer* from the Source dropdown. See screenshot below:
+We need to upload the clinical note set for these 100 children (this simulated dataset is made available with medTurk). In the Admin page, click **Add Clinical Note Set**. You may enter an optional description and a required name. Let's use the following:
+
+<br/>
+<br/>
+**Name:** *curator@example.edu*
+<br/>
+**Password:** *Contains clinical notes for 100 simulated pediatric cancer patients*
+<br/>
+
+Select *pediatric_cancer* from the Source dropdown. See screenshot below:
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/create_curator.png)
 
-medTurk looks for folders in the *datasets* directory. To add your own clinical note sets, create a new folder under *datasets* and add your clinical note files there (see: Uploading a Clinical Note Set for more details).
+To add your own clinical note set, see: Uploading a Clinical Note Set. After this set is uploaded, you'll see the following:
 
-This makes the dataset available for data application.
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/data_upload.png)
 
 ## Step 2: Creating a Questionnaire
 With the clinical note set uploaded, we now need to specify what questions should operate on these data. To do this, click **Create New Questionnaire**. You will see a menu as shown below:
