@@ -96,7 +96,7 @@ There's also another way to answer questions: through the **Bulk Answer** page. 
 The idea of the **Bulk Answer** page, is it may be possible to answer questions in bulk. As an example, suppose a common phrase such as "patient has complained of severe headaches" is shared across many patients. If the question is "Did this patient complain of severe headaches? We may answer yes. Supposing 50 patients shared this phrase, we will now have structured data for 50 patients. This accelerates the completion of the application. You may also choose **Not Relevant**. For example, suppose you are asking whether this patient is caucasian. If the keywords are "white" or "caucasian", phrases such as "white blood cell" or "Dr. White prescribed.." will be present. By ignoring these, we can possibly reduce the number of questions curators need to answer.
 
 ## Downloading the Data
-At any point, you may download the data by...
+At any point, you may download the data by clicking the **Download** link for a given application.
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/download_click.png) 
 
