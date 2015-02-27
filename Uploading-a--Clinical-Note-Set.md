@@ -27,16 +27,16 @@ To upload a clinical note set, you need to prepare patients' notes in JSON (Java
 The structure is simple. It contains two keys: **id** and **records**. 
 
 ```
-id: contains the patient id as given in your EHR (electronic health record) system
+id: Patient id as from the EHR (electronic health record)
 records: contain a list of records
 ```
 
 Each record should have three key/value pairs: **date**, **id**, and **note**
 
 ```
-date: is the date associated with the clinical note
-id: is the record id as given by the EHR system
-note: is free text and is of course, the clinical note
+date: The date associated with the clinical note
+id: The record id from the EHR
+note: Free text; the clinical note
 ```
 
 It is recommended to save the file with a name such as **patient_id.json**. So in this example, the file would be saved as **1.json**. This file then contains all clinical notes specific to one patient. A collection of these files can be grouped into a directory and saved in the **datasets** directory of medTurk. The name of this directory will be identified in the drop down list entitled **Source** when creating a clinical note dataset in medTurk.
