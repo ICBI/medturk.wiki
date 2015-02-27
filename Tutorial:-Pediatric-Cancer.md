@@ -1,7 +1,7 @@
 In this tutorial, we use simulated data to investigate cancer diagnoses for 100 children. We are interested if children were diagnosed with leukemia or neuroblastoma.
 
 ## Step 1: Adding Curators
-We assume no curators have been added to medTurk. To add a curator, click **Add Curator** in the Admin Page. You'll see the following:
+To add a curator, click **Add Curator** in the Admin Page. You'll see the following:
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/add_curator.png)
 
