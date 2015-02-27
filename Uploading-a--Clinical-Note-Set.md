@@ -39,4 +39,4 @@ id: The record id from the EHR
 note: Free text; the clinical note
 ```
 
-It is recommended to save the file with a name such as **patient_id.json**. So in this example, the file would be saved as **1.json**. This file then contains all clinical notes specific to one patient. A collection of these files can be grouped into a directory and saved in the **datasets** directory of medTurk. The name of this directory will be identified in the drop down list entitled **Source** when creating a clinical note dataset in medTurk.
+It is recommended to save the file with a name such as **patient_id.json**. So in this example, the file would be saved as **1.json**. This file then contains all clinical notes specific to one patient. A collection of these files can be grouped into a directory and saved in the **medturk/datasets** directory of medTurk. The name of this directory will be identified in the drop down list entitled **Source** when creating a clinical note dataset in medTurk.
