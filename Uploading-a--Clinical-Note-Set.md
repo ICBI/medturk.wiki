@@ -1,4 +1,4 @@
-To upload a clinical note set, you need to prepare patients' notes in JSON (Javascript Object Notation). As an example, one patient file should look like the following:
+To upload a clinical note set, you need to prepare patients' notes in JSON (Javascript Object Notation). As an example, one patient file would look like the following:
 
 ```
 {
