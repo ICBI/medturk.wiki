@@ -3,11 +3,13 @@
 
 **2.** [Install NodeJS](http://nodejs.org/download/)
 
-**3.** ```git clone https://github.com/ICBI/medturk.git```
+**3.** [Install npm](https://github.com/npm/npm)
 
-**4.** Change directory to *medturk/node_js*. Run: ```npm install```
+**4.** ```git clone https://github.com/ICBI/medturk.git```
 
-**5.** Change directory to *medturk/node_js/security*. Run the following command:
+**5.** Change directory to *medturk/node_js*. Run: ```npm install```
+
+**6.** Change directory to *medturk/node_js/security*. Run the following command:
 ```
 sudo openssl req -x509 -newkey rsa:2048 -keyout medturk-key.pem -out medturk-cert.pem -days 365
 ```
