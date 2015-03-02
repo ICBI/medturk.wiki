@@ -14,7 +14,6 @@ medTurk has a default user account with E-mail of **admin** and password of **pa
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/home.png)
 
-Congratulations! medTurk is now ready for use. 
 
 # Using medTurk
 The best way to learn how to use medTurk, is through a tutorial. Follow this tutorial at [Tutorial: Pediatric Cancer Late Effects](https://github.com/ICBI/medturk/wiki/Tutorial:-Pediatric-Cancer).
