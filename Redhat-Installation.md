@@ -104,6 +104,28 @@ It also creates indices in mongoDB to optimize performance.
 
 
 
+<h2>6. Running medTurk</h2>
+
+Execute the following:
+
+```sh
+sudo node server.js
+```
+
+When you do this, you may see the following message:
+```sh
+Failed to load c++ bson extension, using pure JS version
+```
+
+
+
+See: http://stackoverflow.com/questions/21656420/failed-to-load-c-bson-extension
+to fix 
+
+
+
+
+
 
 
 
