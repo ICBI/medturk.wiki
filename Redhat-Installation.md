@@ -65,10 +65,15 @@ sudo npm install
 This installs all of the node packages medTurk requires.
 
 
-
 <h2>4. Security Setup</h2>
 
-Change to the directory of **medturk/node_js/security**. Run the following command:
+Now, change to the directory of **medturk/node_js/security**
+
+```sh
+cd /var/www/medturk/node_js/security
+```
+
+Now, run the following command:
 ```
 sudo openssl req -nodes -x509 -newkey rsa:2048 -keyout medturk-key.pem -out medturk-cert.pem -days 365
 ```
