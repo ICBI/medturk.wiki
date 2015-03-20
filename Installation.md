@@ -3,13 +3,13 @@
 You need to have [git installed] (http://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to download medTurk. This can be done by executing one of the following commands:
 
 ```
-yum install git
+sudo yum install git
 ```
 
 or
 
 ```
-apt-get install git
+sudo apt-get install git
 ```
 
 Now, to download medTurk, navigate to ```/var/www``` (you may choose a different directory, if you like) and run the following command:
