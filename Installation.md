@@ -1,14 +1,18 @@
-<h2>1. Database Server Setup</h2>
+<h2>1. medTurk Download</h2>
 
-[Install MongodDB](http://docs.mongodb.org/manual/installation/)
+You need to have [git installed] (http://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to download medTurk. To install medTurk, run the following command in the directory you wish to run medTurk from:
+
+```git clone https://github.com/ICBI/medturk.git```
+
+<h2>2. Database Server Setup</h2>
+medTurk uses mongoDB as its database server. To install mongoDB, follow the instructions [provided here] (http://docs.mongodb.org/manual/installation/).
 
 
-<h2>2. Web Server Setup</h2>
-
+<h2>3. Web Server Setup</h2>
 NodeJS provides several binaries to choose from (See [NodeJS Download](http://nodejs.org/download/))
 
-
-For Ubuntu/Linux distributions, node may be installed by running the following commands:
+<h3>Unix/Linux</h3>
+For Unix/Linux distributions, node may be installed by running the following commands:
 
 ```sh
 curl -sL https://rpm.nodesource.com/setup | sudo bash -
@@ -18,19 +22,19 @@ Followed by:
 sudo yum install nodejs
 ```
 
-Run
+After node is installed, browse to the medTurk directory of **medturk/node_js**. From here, run the following command:
 
-<h2>3. Git Setup</h2>
+```sh
+npm install
+```
 
-[Install git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-```git clone https://github.com/ICBI/medturk.git```
+This installs all of the node packages medTurk requires.
 
 
 
 <h2>4. Security Setup</h2>
 
-Change directory to *medturk/node_js/security*. Run the following command:
+Change to the directory of **medturk/node_js/security**. Run the following command:
 ```
 sudo openssl req -nodes -x509 -newkey rsa:2048 -keyout medturk-key.pem -out medturk-cert.pem -days 365
 ```
