@@ -43,7 +43,7 @@ mongo
 This should direct you into the mongo shell. From here, commands such as ```show dbs```, will show the available database. Now, we can start the web server.
 
 <h2>3. Web Server Setup</h2>
-Run the following commands:
+medTurk uses nodeJS as its web server. To install nodeJS, run the following commands:
 ```sh
 curl -sL https://rpm.nodesource.com/setup | sudo bash -
 ```
