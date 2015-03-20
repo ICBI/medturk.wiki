@@ -33,6 +33,13 @@ You can start mongoDB by executing the following command:
 sudo service mongod start
 ```
 
+If you run the following:
+
+```sh
+mongo
+```
+
+This should direct you into the mongo shell. From here, commands such as ```show dbs```, will show the available database. Now, we can start the web server.
 
 <h2>3. Web Server Setup</h2>
 NodeJS provides several binaries to choose from (See [NodeJS Download](http://nodejs.org/download/))
