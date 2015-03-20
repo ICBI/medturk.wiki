@@ -27,6 +27,12 @@ After this, run the following command:
 sudo yum install -y mongodb-org
 ```
 
+You can start mongoDB by executing the following command:
+
+```sh
+sudo service mongod start
+```
+
 
 <h2>3. Web Server Setup</h2>
 NodeJS provides several binaries to choose from (See [NodeJS Download](http://nodejs.org/download/))
