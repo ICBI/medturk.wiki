@@ -42,8 +42,6 @@ mongo
 This should direct you into the mongo shell. From here, commands such as ```show dbs```, will show the available database. Now, we can start the web server.
 
 <h2>3. Web Server Setup</h2>
-NodeJS provides several binaries to choose from (See [NodeJS Download](http://nodejs.org/download/))
-
 Run the following commands:
 ```sh
 curl -sL https://rpm.nodesource.com/setup | sudo bash -
@@ -52,7 +50,13 @@ curl -sL https://rpm.nodesource.com/setup | sudo bash -
 sudo yum install nodejs
 ```
 
-After node is installed, browse to the medTurk directory of **medturk/node_js**. From here, run the following command:
+After this, change to the medTurk/node_js directory with (unless you chose a different directory):
+
+```sh
+/var/www/medturk/node_js
+```
+
+From here, run the following command:
 
 ```sh
 npm install
