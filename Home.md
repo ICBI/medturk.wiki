@@ -1,6 +1,11 @@
 # Installation
 To install, follow the instructions at the [Installation Page](https://github.com/ICBI/medturk/wiki/Installation).
 
+# Running medTurk
+Ensure mongoDB is running (defaults to port 27017). Change to the directory of *medturk/node_js* and run
+```sh
+sudo node server.js
+
 ```
 Navigate to **https://localhost** in your web browser. You should see the following
 
