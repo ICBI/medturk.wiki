@@ -1,14 +1,15 @@
 <h2>1. medTurk Download</h2>
 
-You need to have [git installed] (http://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to download medTurk. This can be done by executing one of the following commands:
+If you do not have [git installed] (http://git-scm.com/book/en/v2/Getting-Started-Installing-Git), run the following command to download git.
 
 ```
 sudo yum install git
 ```
-
-Now, to download medTurk, navigate to ```/var/www``` (you may choose a different directory, if you like) and run the following command:
+Next, change your directory to ```/var/www``` (you may choose a different directory--this is where the web server will operate from) and run the following command:
 
 ```sudo git clone https://github.com/ICBI/medturk.git```
+
+This is where the code for the web 
 
 <h2>2. Database Server Setup</h2>
 medTurk uses mongoDB as its database server. To [install mongoDB](http://docs.mongodb.org/manual/installation/), create the file ```/etc/yum.repos.d/mongodb-org-3.0.repo``` with the following contents:
