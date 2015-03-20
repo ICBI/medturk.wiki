@@ -9,7 +9,7 @@ Next, change your directory to ```/var/www``` (you may choose a different direct
 
 ```sudo git clone https://github.com/ICBI/medturk.git```
 
-This is where the code for the web 
+You should now have the folder ```/var/www/medturk``` with all of its contents.
 
 <h2>2. Database Server Setup</h2>
 medTurk uses mongoDB as its database server. To [install mongoDB](http://docs.mongodb.org/manual/installation/), create the file ```/etc/yum.repos.d/mongodb-org-3.0.repo``` with the following contents:
