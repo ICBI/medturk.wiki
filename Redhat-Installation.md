@@ -86,10 +86,10 @@ This will generate a self-signed certificate valid for a year. It is recommended
 
 **2.** Modify the line ```'api_url' : 'https://localhost'``` in the file ```/var/www/medturk/ui/js/config.js``` accordingly 
 
-**3.** Run the python script
+**3.** Run the following node script
 
 ```sh
-python /var/www/medturk/setup.py
+node /var/www/medturk/setup.js
 ```
 
 This creates a default user account of:
