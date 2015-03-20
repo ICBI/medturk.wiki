@@ -19,6 +19,22 @@ Now, to download medTurk, navigate to ```/var/www``` (you may choose a different
 <h2>2. Database Server Setup</h2>
 medTurk uses mongoDB as its database server. To install mongoDB, follow the instructions [provided here] (http://docs.mongodb.org/manual/installation/).
 
+Create the file ```/etc/yum.repos.d/mongodb-org-3.0.repo``` with the following contents:
+
+```sh
+[mongodb-org-3.0]
+name=MongoDB Repository
+baseurl=http://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/3.0/x86_64/
+gpgcheck=0
+enabled=1
+```
+
+After this, run the following command:
+
+```sh
+sudo yum install -y mongodb-org
+```
+
 
 <h2>3. Web Server Setup</h2>
 NodeJS provides several binaries to choose from (See [NodeJS Download](http://nodejs.org/download/))
