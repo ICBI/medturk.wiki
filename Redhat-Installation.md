@@ -82,18 +82,11 @@ This will generate a self-signed certificate valid for a year. It is recommended
 
 <h2>5. Configurations</h2>
 
-Change to the directory of **medturk/ui/js**
+1. Modify the line ```config['api_url'] = https://localhost ``` in the file ```/var/www/medturk/ui/js/config.js``` accordingly
 
-```sh
-cd /var/www/medturk/ui/js
-```
- And edit the file ```config.js```. Modify the line of
+2. Modify the line ```'api_url' : 'https://localhost'``` in the file ```/var/www/medturk/ui/js/config.js``` accordingly 
 
-```sh
-config['api_url'] = 'https://localhost'
-```
 
-to the address of the web server.
 
 
 
