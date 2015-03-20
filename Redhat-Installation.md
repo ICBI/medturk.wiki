@@ -44,13 +44,10 @@ This should direct you into the mongo shell. From here, commands such as ```show
 <h2>3. Web Server Setup</h2>
 NodeJS provides several binaries to choose from (See [NodeJS Download](http://nodejs.org/download/))
 
-<h3>Unix/Linux</h3>
-For Unix/Linux distributions, node may be installed by running the following commands:
-
+Run the following commands:
 ```sh
 curl -sL https://rpm.nodesource.com/setup | sudo bash -
 ```
-Followed by:
 ```sh
 sudo yum install nodejs
 ```
