@@ -59,7 +59,7 @@ After this, change to the medTurk/node_js directory with (unless you chose a dif
 From here, run the following command:
 
 ```sh
-npm install
+sudo npm install
 ```
 
 This installs all of the node packages medTurk requires.
