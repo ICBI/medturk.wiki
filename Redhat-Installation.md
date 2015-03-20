@@ -82,9 +82,24 @@ This will generate a self-signed certificate valid for a year. It is recommended
 
 <h2>5. Configurations</h2>
 
-1. Modify the line ```config['api_url'] = https://localhost ``` in the file ```/var/www/medturk/ui/js/config.js``` accordingly
+**1.** Modify the line ```config['api_url'] = https://localhost ``` in the file ```/var/www/medturk/ui/js/config.js``` accordingly
 
-2. Modify the line ```'api_url' : 'https://localhost'``` in the file ```/var/www/medturk/ui/js/config.js``` accordingly 
+**2.** Modify the line ```'api_url' : 'https://localhost'``` in the file ```/var/www/medturk/ui/js/config.js``` accordingly 
+
+**3.** Run the python script
+
+```sh
+python /var/www/medturk/setup.py
+```
+
+This creates a default user account of:
+
+**username:** **admin**
+
+**password:** **password**
+
+It also creates indices in mongoDB to optimize performance.
+
 
 
 
