@@ -14,7 +14,7 @@ sudo apt-get install git
 
 Now, to download medTurk, navigate to ```/var/www``` (you may choose a different directory, if you like) and run the following command:
 
-```git clone https://github.com/ICBI/medturk.git```
+```sudo git clone https://github.com/ICBI/medturk.git```
 
 <h2>2. Database Server Setup</h2>
 medTurk uses mongoDB as its database server. To install mongoDB, follow the instructions [provided here] (http://docs.mongodb.org/manual/installation/).
