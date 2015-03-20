@@ -1,6 +1,18 @@
 <h2>1. medTurk Download</h2>
 
-You need to have [git installed] (http://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to download medTurk. To install medTurk, run the following command in the directory you wish to run medTurk from. In these instructions, we choose ```/var/www``` as the root directory
+You need to have [git installed] (http://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to download medTurk. This can usually be done by executing one of the following commands:
+
+```
+yum install git
+```
+
+or
+
+```
+apt-get install git
+```
+
+Now, to download medTurk, navigate to ```/var/www``` (you may choose a different directory, if you like) and run the following command:
 
 ```git clone https://github.com/ICBI/medturk.git```
 
