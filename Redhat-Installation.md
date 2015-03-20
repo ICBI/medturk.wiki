@@ -81,7 +81,21 @@ sudo openssl req -nodes -x509 -newkey rsa:2048 -keyout medturk-key.pem -out medt
 This will generate a self-signed certificate valid for a year. It is recommended of course, you do not self-sign. This generates two files: **medturk-key.pem** and **medturk-cert.pem**
 
 <h2>5. Configurations</h2>
-TODO
+
+Change to the directory of **medturk/ui/js**
+
+```sh
+cd /var/www/medturk/ui/js
+```
+ And edit the file ```config.js```. Modify the line of
+
+```sh
+config['api_url'] = 'https://localhost'
+```
+
+to the address of the web server.
+
+
 
 
 
