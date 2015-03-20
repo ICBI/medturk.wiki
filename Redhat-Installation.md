@@ -53,7 +53,7 @@ sudo yum install nodejs
 After this, change to the medTurk/node_js directory with (unless you chose a different directory):
 
 ```sh
-/var/www/medturk/node_js
+cd /var/www/medturk/node_js
 ```
 
 From here, run the following command:
@@ -62,12 +62,12 @@ From here, run the following command:
 sudo npm install
 ```
 
-This installs all of the node packages medTurk requires.
+This installs various node packages medTurk uses.
 
 
 <h2>4. Security Setup</h2>
 
-Now, change to the directory of **medturk/node_js/security**
+Change to the directory of **medturk/node_js/security**
 
 ```sh
 cd /var/www/medturk/node_js/security
