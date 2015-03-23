@@ -119,7 +119,7 @@ When you do this, if see the following message:
 Failed to load c++ bson extension, using pure JS version
 ```
 
-
+You can resolve this by the following instructions [here](https://github.com/ICBI/medturk/wiki/BSON-Error).
 
 
 You should now be able to [run medTurk](https://github.com/ICBI/medturk/wiki#running-medturk).
