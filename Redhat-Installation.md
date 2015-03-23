@@ -122,4 +122,5 @@ Failed to load c++ bson extension, using pure JS version
 
 Resolve this by following [these instructions](https://github.com/ICBI/medturk/wiki/BSON-Error).
 <br/>
+<br/>
 You should now be able to [run medTurk](https://github.com/ICBI/medturk/wiki#running-medturk).
