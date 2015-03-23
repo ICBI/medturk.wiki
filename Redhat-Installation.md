@@ -112,38 +112,12 @@ Execute the following:
 sudo node server.js
 ```
 
+<br/>
+<br/>
 When you do this, if see the following message:
 ```sh
 Failed to load c++ bson extension, using pure JS version
 ```
-
-You can resolve this by modifying the file:
-
-```sh
-/var/www/medturk/node_js/node_modules/mongodb/node_modules/bson/ext/index.js
-```
-And replacing the two passages of text of:
-
- ```sh
-require('../build/Release/bson')
-```
-
-with
-
- ```sh
-require('bson')
-```
-
-
-
-See: http://stackoverflow.com/questions/21656420/failed-to-load-c-bson-extension
-to fix 
-
-
-
-
-
-
 
 
 
