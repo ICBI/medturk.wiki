@@ -114,12 +114,12 @@ sudo node server.js
 
 <br/>
 <br/>
-When you do this, if see the following message:
+If you see the message:
+
 ```sh
 Failed to load c++ bson extension, using pure JS version
 ```
 
-You can resolve this by the following instructions [here](https://github.com/ICBI/medturk/wiki/BSON-Error).
-
-
+Resolve this by following [these instructions](https://github.com/ICBI/medturk/wiki/BSON-Error).
+<br/>
 You should now be able to [run medTurk](https://github.com/ICBI/medturk/wiki#running-medturk).
