@@ -50,6 +50,9 @@ curl -sL https://rpm.nodesource.com/setup | sudo bash -
 ```sh
 sudo yum install nodejs
 ```
+```sh
+sudo yum install -y gcc-c++ make
+```
 
 After this, change to the medTurk/node_js directory with (unless you chose a different directory):
 
@@ -90,7 +93,7 @@ This will generate a self-signed certificate valid for a year. It is recommended
 **3.** Run the following node script
 
 ```sh
-node /var/www/medturk/setup.js
+node /var/www/medturk/node_js/setup.js
 ```
 
 This creates a default user account of:
