@@ -112,11 +112,22 @@ It also creates indices in mongoDB to optimize performance.
 Execute the following:
 
 ```sh
-sudo node server.js
+sudo forever start server.js
 ```
 <br/>
 <i>NOTE: If you see the message <code>Failed to load c++ bson extension, using pure JS version</code>
 resolve this by following [these instructions](https://github.com/ICBI/medturk/wiki/BSON-Error).</i>
 <br/>
 
-You should now be able to [run medTurk](https://github.com/ICBI/medturk/wiki#running-medturk).
+
+To stop the web server, execute the following:
+```sh
+ps axl | grep node
+```
+
+Locate the two node instances and kill them via:
+```sh
+kill pid
+```
+Where pid is the process id
+
