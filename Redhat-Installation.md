@@ -42,6 +42,11 @@ mongo
 
 This should direct you into the mongo shell. From here, commands such as ```show dbs```, will show the available database. Now, we can start the web server.
 
+```sh
+iptables -I INPUT -s ip_address_of_api_server -p tcp --destination-port 27017 -m state --state NEW,ESTABLISHED -j ACCEPT
+iptables -I OUTPUT -d ip_address_of_api_server -p tcp --source-port 27017 -m state --state ESTABLISHED -j ACCEPT
+```
+
 <h2>3. Web Server Setup</h2>
 medTurk uses nodeJS as its web server. To install nodeJS, run the following commands:
 ```sh
