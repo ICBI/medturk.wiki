@@ -42,9 +42,18 @@ mongo
 
 This should direct you into the mongo shell. From here, commands such as ```show dbs```, will show the available database. Now, we can start the web server.
 
+If running the database as a separate server, ensure your local firewall rules allow incoming connections from the web server
 ```sh
-iptables -I INPUT -s ip_address_of_api_server -p tcp --destination-port 27017 -m state --state NEW,ESTABLISHED -j ACCEPT
-iptables -I OUTPUT -d ip_address_of_api_server -p tcp --source-port 27017 -m state --state ESTABLISHED -j ACCEPT
+iptables -I INPUT -s ip_address_of_web_server -p tcp --destination-port 27017 -m state --state NEW,ESTABLISHED -j ACCEPT
+iptables -I OUTPUT -d ip_address_of_web_server -p tcp --source-port 27017 -m state --state ESTABLISHED -j ACCEPT
+```
+
+Where you replace ```ip_address_of_web_server``` with the IP address of your web server. Also, modify the ```/etc/mongod.conf``` as follows:
+
+```sh
+sslPEMKeyFile = etc/ssl/mongodb.pem
+sslMode = true
+bind_ip=127.0.0.1,ip_address_of_db_server
 ```
 
 <h2>3. Web Server Setup</h2>
