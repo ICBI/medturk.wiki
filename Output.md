@@ -33,5 +33,5 @@ The date/time the curator answered.
 
 The name of the curator (i.e., their user id)
 
-** Tag Columns **
+**Tag Columns**
 In addition, there will be a column for each tag found in the questionnaire. If the question had the particular tag, it will receive a value of '1'. Otherwise, '0'.
