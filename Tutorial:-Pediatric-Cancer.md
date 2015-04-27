@@ -98,3 +98,5 @@ At any point, you may download the data by clicking the **Download** link for a 
 You'll receive a .csv file in your Downloads folder. Upon opening the file, you'll see something like the following:
 
 ![alt tag](https://github.com/ICBI/medturk/blob/master/images/data.png)
+
+[This link](https://github.com/ICBI/medturk/wiki/Output) explains the output in detail.
