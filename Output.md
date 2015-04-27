@@ -1,5 +1,6 @@
-An output file from a medTurk application contains 5 columns and a column for each tag found in the questionnaire.
+An output file from a medTurk application contains 8 columns and a column for each tag in the questionnaire. Below is a screenshot from such output:
 
+![alt tag](https://github.com/ICBI/medturk/blob/master/images/data.png)
 
 **Patient id**
 
