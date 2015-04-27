@@ -1,1 +1,1 @@
-TODO
+An output file from a medTurk application contains 5 columns and a column for each tag found in the questionnaire.
