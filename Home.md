@@ -1,5 +1,6 @@
 # Installation
-To install, follow the instructions at the [Installation Page](https://github.com/ICBI/medturk/wiki/Installation).
+To install, follow the instructions at the [Installation Page](https://github.com/ICBI/medturk/wiki/Install).
+
 
 # Logging In
 In your web browser, navigate to **https://ip_address** where ip_address is the ip_address of the machine hosting medTurk. You should see the following
